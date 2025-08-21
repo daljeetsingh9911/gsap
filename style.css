@@ -55,15 +55,39 @@ body {
   height: 200px;
   background-color: red;
 }
-#page4 {
-  display: block;
-  padding: 20px;
+/* Cursor Styles */
+#cursor{
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 8px;
+  height: 50px;
+  width: 50px;
+  position: fixed;
+  background-color: white; 
+  border-radius: 50%;
+  z-index: 9;
 }
-#page2 h1 {
-  padding-left: 100px;
-  padding-right: 100px;
-  font-size: 30vw;
-  font-weight: 800;
-  text-transform: uppercase;
-  white-space: nowrap;
+#page1 #image {
+  position: relative;
 }
+#page1 #image img{
+  height: 60%;
+  width: 100%;
+  object-fit: cover;  
+}
+
+#page1 #image #overlay{
+  background-color: #11111136;
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+}
+
+/* Cursor Styles */
