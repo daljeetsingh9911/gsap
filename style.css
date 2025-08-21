@@ -8,6 +8,10 @@ html,body{
     height: 100%;
     width: 100%;
 }
+body {
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+}
 
 #page1,#page2,#page3,#page4 {
     width: 100%;
@@ -32,8 +36,29 @@ html,body{
   background-color: lightgoldenrodyellow;
 }
 
-.box {
-    width: 100px;
-    height: 100px;
-    background-color: red;
+#page2 h2 {
+    font-size: 20vw;
+    font-weight: 800;
+    text-transform: uppercase;
+    white-space: nowrap ;
+}
+
+#page2 .box,#page3 .box,#page4 .box,#page5 .box {
+    width: 200px;
+    height:200px;
+    background-color :red;
+}
+#page4{
+  display: block;
+  padding: 20px; 
+}
+#page4 h1 {
+    background-color: aqua;
+    font-size: 10vw;
+    font-weight: 800;
+    text-transform: uppercase;
+    white-space: nowrap ;
+}
+#page4 h1:last-child{
+  background-color: lightsalmon;
 }

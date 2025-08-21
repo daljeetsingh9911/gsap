@@ -1,37 +1,50 @@
-gsap.to("#page1 .box", { duration: 1,delay:1, scale: 2 });
-
-gsap.to("#page2 .box", { 
-    duration: 1,
+gsap.to("#page2 .box", {
     scale: 2,
-    rotate:360,
+    rotate: 360,
+    duration: 1,
     scrollTrigger: {
         trigger: "#page2 .box",
         scroller: "body",
-        markers: true,
-        scrub: true
+        scrub: true,
+        start: "top 60% "
     }
 });
 
-gsap.to("#page3 .box", { 
-    duration: 1,
+gsap.to("#page3 .box", {
     scale: 2,
-    rotate:360,
+    rotate: 360,
+    duration: 1,
     scrollTrigger: {
         trigger: "#page3 .box",
         scroller: "body",
-        markers: true,
-        scrub: true
+        scrub: true,
+        start: "top 60%",
     }
 });
 
-gsap.to("#page4 .box", { 
-    duration: 1,
-    scale: 2,
-    rotate:360,
+gsap.from("#page4 h1:first-child", {
+    opacity: 0,
+    x:"100%",
     scrollTrigger: {
-        trigger: "#page4 .box",
+        trigger: "#page4",
         scroller: "body",
+        start: "top 50%",
+        end: "top 30%",
+        scrub: true,
         markers: true,
-        scrub: true
+
+    }
+});
+
+gsap.from("#page4 h1:last-child", {
+    x:"60%",
+    scrollTrigger: {
+        x: "-100%",
+        trigger: "#page4",
+        scroller: "body",
+        start: "top 50%",
+        end: "top 30%",
+        scrub: true,
+        markers: true,
     }
 });
